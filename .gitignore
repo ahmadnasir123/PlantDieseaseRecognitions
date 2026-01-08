@@ -1,0 +1,24 @@
+# Model files
+*.h5
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.pb
+*.onnx
+*.tflite
+*.joblib
+*.bin
+*.safetensors
+
+# Model directories
+models/
+checkpoints/
+weights/
+saved_models/
+
+# Large data files
+*.hdf5
+*.npy
+*.npz
